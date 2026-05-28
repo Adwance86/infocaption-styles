@@ -1,0 +1,88 @@
+/* =========================
+   GLOBAL BACKGROUND
+========================= */
+body {
+    background-color: #f7f3ea !important;
+    font-family: Barlow, Arial, sans-serif;
+}
+
+
+/* =========================
+   HEADER (Top area)
+========================= */
+.header,
+.top,
+.navbar,
+.infocaption-header {
+    background: linear-gradient(to bottom, #00426d, #0075bf) !important;
+    border: none !important;
+}
+
+
+/* =========================
+   SEARCH BAR
+========================= */
+input[type="text"],
+.search-box {
+    border-radius: 10px !important;
+    border: none !important;
+    padding: 10px 15px;
+}
+
+
+/* =========================
+   TITLES
+========================= */
+h1, h2, h3 {
+    color: #0075bf !important;
+    font-weight: 600;
+}
+
+
+/* =========================
+   CARDS / BOXAR
+========================= */
+.card,
+.panel,
+.tile,
+.portal-card {
+    background-color: #ffffff !important;
+    border-radius: 12px !important;
+    border: 1px solid #e0e0e0 !important;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+    transition: all 0.2s ease;
+}
+
+.card:hover,
+.panel:hover,
+.tile:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.08);
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+button,
+.btn {
+    background-color: #0075bf !important;
+    color: #ffffff !important;
+    border-radius: 10px !important;
+    border: none !important;
+    padding: 10px 20px;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #005a94 !important;
+}
+
+
+/* =========================
+   PROCESS BUTTONS
+========================= */
+.main-process,
+.support-process,
+.process-button {
+    background-color: #ffffff !important;
